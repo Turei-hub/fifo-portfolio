@@ -91,6 +91,7 @@ export const jobs = [
     role: 'Tree Faller / Bushman',
     place: 'Commercial forestry · Gisborne, NZ',
     imgs: [
+      { src: '/img/forestry-logs.webp', alt: 'Fallers cutting a stack of felled pine logs with chainsaws', wide: true },
       { src: '/img/forestry-felling.webp', alt: 'Turei in helmet, visor and earmuffs with his chainsaw beside a felled pine' },
       { src: '/img/forestry-crew.webp', alt: 'Felling crew with chainsaws beside a loaded logging truck' },
     ],

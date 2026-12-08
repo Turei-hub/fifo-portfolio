@@ -19,7 +19,7 @@ export default function Experience() {
               <div className="mt-4 grid grid-cols-2 gap-3 max-w-xl">
                 {j.imgs.map((img) => (
                   <img key={img.src} src={img.src} alt={img.alt} loading="lazy"
-                    className="w-full aspect-square object-cover rounded border border-line block" />
+                    className={`w-full object-cover rounded border border-line block ${img.wide ? 'col-span-2 aspect-video' : 'aspect-square'}`} />
                 ))}
               </div>
             )}
