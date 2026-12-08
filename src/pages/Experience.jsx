@@ -15,6 +15,14 @@ export default function Experience() {
             <ul className="m-0 pl-5 text-mute max-w-3xl flex flex-col gap-1">
               {j.points.map((p) => <li key={p}>{p}</li>)}
             </ul>
+            {j.imgs && (
+              <div className="mt-4 grid grid-cols-2 gap-3 max-w-xl">
+                {j.imgs.map((img) => (
+                  <img key={img.src} src={img.src} alt={img.alt} loading="lazy"
+                    className="w-full aspect-square object-cover rounded border border-line block" />
+                ))}
+              </div>
+            )}
           </li>
         ))}
       </ol>
