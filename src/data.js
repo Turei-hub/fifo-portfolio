@@ -7,8 +7,8 @@ export const site = {
   location: 'Kalgoorlie, WA',
   email: 'milner.turei@gmail.com',
   phone: null, // TODO: AU mobile, e.g. '04xx xxx xxx'
-  roster: null, // TODO: e.g. 'Open to 2:1, 8/6 or 7/7'
-  startDate: null, // TODO: e.g. 'Immediately' or 'From 5 January 2027'
+  roster: 'Open to any roster: FIFO, DIDO or Kalgoorlie residential',
+  startDate: 'Immediately',
   cvUrl: '/Turei_Milner_CV.pdf', // replace public/Turei_Milner_CV.pdf to update the download
   linkedin: 'https://www.linkedin.com/in/turei-milner-2682b5361/',
   github: 'https://github.com/Turei-hub',
@@ -58,7 +58,7 @@ export const strengths = [
 // TODO: fill in years and company names. null values are hidden.
 export const jobs = [
   {
-    dates: null, // TODO: year started at Amber Tech
+    dates: '2026',
     role: 'Dispatcher',
     place: 'Amber Tech warehouse · Auckland, NZ',
     points: [
