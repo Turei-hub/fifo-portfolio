@@ -58,8 +58,8 @@ export const strengths = [
 // TODO: fill in years and company names. null values are hidden.
 export const jobs = [
   {
-    dates: '2026',
-    role: 'Dispatcher',
+    dates: '2025 – DEC 2026',
+    role: 'Storeperson / Dispatcher (casual)',
     place: 'Amber Tech warehouse · Auckland, NZ',
     points: [
       'Pick and pack orders and run dispatch using the Pronto Xi ERP system',
