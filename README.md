@@ -15,7 +15,7 @@ npm run dev
 
 All the text lives in [`src/data.js`](src/data.js). Anything set to `null` is hidden on the live site, so fill these in when you have them:
 
-- `site.phone`, `site.roster`, `site.startDate`
+- `site.roster`, `site.startDate`
 - `site.cvUrl`: put the final CV PDF in `public/` (e.g. `public/Turei_Milner_CV.pdf`) and set `cvUrl: '/Turei_Milner_CV.pdf'`. Until then the button says "Request my CV".
 - `jobs[].dates` and company names
 - `projects[].url` for Te Pātaka, Phone Ninja and Bush to Browser

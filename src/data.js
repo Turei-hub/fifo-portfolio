@@ -6,7 +6,7 @@ export const site = {
   fullName: 'Turei Hori Reihana Milner',
   location: 'Kalgoorlie, WA',
   email: 'milner.turei@gmail.com',
-  phone: null, // TODO: AU mobile, e.g. '04xx xxx xxx'
+  phone: '0494 842 083',
   roster: 'Open to any roster: FIFO, DIDO or Kalgoorlie residential',
   startDate: 'Immediately',
   cvUrl: '/Turei_Milner_CV.pdf', // replace public/Turei_Milner_CV.pdf to update the download
